@@ -1,0 +1,18 @@
+{
+  "sharedDir": "shared",
+  "dependenciesDir": "extern",
+  "info": {
+    "name": "ImageFactoryQuest",
+    "id": "imagefactoryquest",
+    "version": "0.1.0",
+    "url": null,
+    "additionalData": { "overrideSoName": "libimagefactoryquest.so" }
+  },
+  "dependencies": [
+    { "id": "beatsaber-hook", "versionRange": "^6.4.2", "additionalData": {} },
+    { "id": "bs-cordl", "versionRange": "4008.*", "additionalData": {} },
+    { "id": "custom-types", "versionRange": "^0.18.3", "additionalData": {} },
+    { "id": "paper2_scotland2", "versionRange": "^4.6.4", "additionalData": {} }
+  ],
+  "additionalData": {}
+}
