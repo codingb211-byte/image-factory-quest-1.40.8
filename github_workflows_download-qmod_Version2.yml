@@ -1,0 +1,23 @@
+name: Package downloadable QMOD
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Package QMOD
+        run: python3 .github/scripts/package_qmod.py
+
+      - name: Upload downloadable QMOD
+        uses: actions/upload-artifact@v4
+        with:
+          name: ImageFactoryQuest-qmod
+          path: ImageFactoryQuest-*.qmod
+          if-no-files-found: error
+          retention-days: 30
