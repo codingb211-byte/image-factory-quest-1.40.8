@@ -1,0 +1,5 @@
+# ImageFactoryQuest
+
+Beat Saber Quest 1.40.8 (1.40.8_7379) mod for camera-facing PNG and animated GIF sprites. GitHub Actions builds an arm64 QMOD and uploads the `ImageFactoryQuest-qmod` artifact.
+
+Add each image and matching JSON config to `UserData/ImageFactoryQuest/Images/`. Supported presenters are `Everywhere` and `InMenu`; configuration keys are `presenter`, `anchorX`, `anchorY`, and `scale`.
